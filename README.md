@@ -1,0 +1,1 @@
+# Markdown Slides\n\nConvert markdown files into interactive presentation slides.\n\n## Features\n- Split by `---` separators\n- Speaker notes support\n- Dark/light themes\n- Fade transitions\n\n## Usage\n```js\nconst { SlideParser } = require('./index');\nconst parser = new SlideParser({ theme: 'dark' });\nconst slides = parser.parse(markdownContent);\n```\n
